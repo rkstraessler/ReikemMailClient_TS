@@ -52,8 +52,8 @@
   },
   "devDependencies": {
     "@types/mime-types": "^3.0.1",
-    "@types/node": "^26.6.11",
-    "oxlint": "^1.95.0",
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   }
 }
